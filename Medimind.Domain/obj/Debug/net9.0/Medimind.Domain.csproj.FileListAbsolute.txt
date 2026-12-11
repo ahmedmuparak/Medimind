@@ -1,0 +1,15 @@
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\bin\Debug\net9.0\questpdf_fonts_lato.br
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\bin\Debug\net9.0\Medimind.Domain.deps.json
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\bin\Debug\net9.0\Medimind.Domain.runtimeconfig.json
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\bin\Debug\net9.0\Medimind.Domain.dll
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\bin\Debug\net9.0\Medimind.Domain.pdb
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\Medimind.Domain.csproj.AssemblyReference.cache
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\Medimind.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\Medimind.Domain.AssemblyInfoInputs.cache
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\Medimind.Domain.AssemblyInfo.cs
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\Medimind.Domain.csproj.CoreCompileInputs.cache
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\Medimind.Domain.dll
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\refint\Medimind.Domain.dll
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\Medimind.Domain.pdb
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\Medimind.Domain.genruntimeconfig.cache
+E:\Graduation Project\Medimind\Medimind.API\Medimind.Domain\obj\Debug\net9.0\ref\Medimind.Domain.dll
