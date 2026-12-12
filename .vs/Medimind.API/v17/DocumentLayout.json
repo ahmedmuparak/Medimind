@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Graduation Project\\Medimind\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Migrations\\20261212225738_initTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Medimind.Infrastructure\\Migrations\\20261212225738_initTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|e:\\graduation project\\medimind\\medimind.infrastructure\\persistence\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|solutionrelative:medimind.infrastructure\\persistence\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C5C3915-4DD0-4C52-AB57-BDCA1A4FFA26}|Medimind.API\\Medimind.API.csproj|e:\\graduation project\\medimind\\medimind.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5C3915-4DD0-4C52-AB57-BDCA1A4FFA26}|Medimind.API\\Medimind.API.csproj|solutionrelative:medimind.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Migrations\\20261212225327_initTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Medimind.Infrastructure\\Migrations\\20261212225327_initTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5E20A3-5D3A-4FC7-8387-02CDA7E35B10}|Medimind.Domain\\Medimind.Domain.csproj|e:\\graduation project\\medimind\\medimind.domain\\entities\\aimessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5E20A3-5D3A-4FC7-8387-02CDA7E35B10}|Medimind.Domain\\Medimind.Domain.csproj|solutionrelative:medimind.domain\\entities\\aimessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5E20A3-5D3A-4FC7-8387-02CDA7E35B10}|Medimind.Domain\\Medimind.Domain.csproj|e:\\graduation project\\medimind\\medimind.domain\\entities\\aiconversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5E20A3-5D3A-4FC7-8387-02CDA7E35B10}|Medimind.Domain\\Medimind.Domain.csproj|solutionrelative:medimind.domain\\entities\\aiconversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|e:\\graduation project\\medimind\\medimind.infrastructure\\persistence\\seed\\locationseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|solutionrelative:medimind.infrastructure\\persistence\\seed\\locationseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|e:\\graduation project\\medimind\\medimind.infrastructure\\identity\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|solutionrelative:medimind.infrastructure\\identity\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|e:\\graduation project\\medimind\\medimind.infrastructure\\identity\\approles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|solutionrelative:medimind.infrastructure\\identity\\approles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|e:\\graduation project\\medimind\\medimind.infrastructure\\identity\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{898F7F43-0FC7-4605-A9EB-7F34F3FC5605}|Medimind.Infrastructure\\Medimind.Infrastructure.csproj|solutionrelative:medimind.infrastructure\\identity\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261212225738_initTables.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Migrations\\20261212225738_initTables.cs",
+              "RelativeDocumentMoniker": "Medimind.Infrastructure\\Migrations\\20261212225738_initTables.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Migrations\\20261212225738_initTables.cs",
+              "RelativeToolTip": "Medimind.Infrastructure\\Migrations\\20261212225738_initTables.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:57:39.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Persistence\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Medimind.Infrastructure\\Persistence\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Persistence\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "Medimind.Infrastructure\\Persistence\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:55:29.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.API\\Program.cs",
+              "RelativeDocumentMoniker": "Medimind.API\\Program.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.API\\Program.cs",
+              "RelativeToolTip": "Medimind.API\\Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:55:19.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20261212225327_initTables.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Migrations\\20261212225327_initTables.cs",
+              "RelativeDocumentMoniker": "Medimind.Infrastructure\\Migrations\\20261212225327_initTables.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Migrations\\20261212225327_initTables.cs",
+              "RelativeToolTip": "Medimind.Infrastructure\\Migrations\\20261212225327_initTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:53:27.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AiMessage.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Entities\\AiMessage.cs",
+              "RelativeDocumentMoniker": "Medimind.Domain\\Entities\\AiMessage.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Entities\\AiMessage.cs",
+              "RelativeToolTip": "Medimind.Domain\\Entities\\AiMessage.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:53:08.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AiConversation.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Entities\\AiConversation.cs",
+              "RelativeDocumentMoniker": "Medimind.Domain\\Entities\\AiConversation.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Entities\\AiConversation.cs",
+              "RelativeToolTip": "Medimind.Domain\\Entities\\AiConversation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:53:07.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IdentitySeeder.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Identity\\IdentitySeeder.cs",
+              "RelativeDocumentMoniker": "Medimind.Infrastructure\\Identity\\IdentitySeeder.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Identity\\IdentitySeeder.cs",
+              "RelativeToolTip": "Medimind.Infrastructure\\Identity\\IdentitySeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:49:34.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppRoles.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Identity\\AppRoles.cs",
+              "RelativeDocumentMoniker": "Medimind.Infrastructure\\Identity\\AppRoles.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Identity\\AppRoles.cs",
+              "RelativeToolTip": "Medimind.Infrastructure\\Identity\\AppRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:49:33.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Identity\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Medimind.Infrastructure\\Identity\\ApplicationUser.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Identity\\ApplicationUser.cs",
+              "RelativeToolTip": "Medimind.Infrastructure\\Identity\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:49:29.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LocationSeed.cs",
+              "DocumentMoniker": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Persistence\\Seed\\LocationSeed.cs",
+              "RelativeDocumentMoniker": "Medimind.Infrastructure\\Persistence\\Seed\\LocationSeed.cs",
+              "ToolTip": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Persistence\\Seed\\LocationSeed.cs",
+              "RelativeToolTip": "Medimind.Infrastructure\\Persistence\\Seed\\LocationSeed.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAAALUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T22:46:23.084Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 
 using Medimind.API.Middleware;
+using Medimind.Infrastructure.Identity;
+using Medimind.Infrastructure.Persistence;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
+using System;
 
 namespace Medimind.API
 {
@@ -16,9 +21,20 @@ namespace Medimind.API
 
             // Database
 
-
+            builder.Services.AddDbContext<MedimindDbContext>(options =>
+                options.UseSqlServer(
+                builder.Configuration.GetConnectionString("DefaultConnection")));
 
             // Identity
+
+            builder.Services.AddIdentityCore<ApplicationUser>(options =>
+            {
+                options.User.RequireUniqueEmail = true;
+                options.Password.RequiredLength = 8;
+            })
+            .AddRoles<IdentityRole>()
+            .AddEntityFrameworkStores<MedimindDbContext>()
+            .AddDefaultTokenProviders();
 
 
             // Authentication - JWT

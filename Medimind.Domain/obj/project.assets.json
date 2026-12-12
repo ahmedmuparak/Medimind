@@ -6299,11 +6299,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj",
+      "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj",
       "projectName": "Medimind.Domain",
-      "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj",
+      "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj",
       "packagesPath": "C:\\Users\\Ahmed Mubarak\\.nuget\\packages\\",
-      "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\obj\\",
+      "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API\\Medimind.API.csproj": {}
+    "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API.csproj": {}
   },
   "projects": {
-    "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API\\Medimind.API.csproj": {
+    "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API\\Medimind.API.csproj",
+        "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API.csproj",
         "projectName": "Medimind.API",
-        "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API\\Medimind.API.csproj",
+        "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API.csproj",
         "packagesPath": "C:\\Users\\Ahmed Mubarak\\.nuget\\packages\\",
-        "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.API\\obj\\",
+        "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,11 +32,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Application\\Medimind.Application.csproj": {
-                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Application\\Medimind.Application.csproj"
+              "E:\\Graduation Project\\Medimind\\Medimind.Application\\Medimind.Application.csproj": {
+                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Application\\Medimind.Application.csproj"
               },
-              "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj": {
-                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj"
+              "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj": {
+                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj"
               }
             }
           }
@@ -119,14 +119,14 @@
         }
       }
     },
-    "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Application\\Medimind.Application.csproj": {
+    "E:\\Graduation Project\\Medimind\\Medimind.Application\\Medimind.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Application\\Medimind.Application.csproj",
+        "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.Application\\Medimind.Application.csproj",
         "projectName": "Medimind.Application",
-        "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Application\\Medimind.Application.csproj",
+        "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Application\\Medimind.Application.csproj",
         "packagesPath": "C:\\Users\\Ahmed Mubarak\\.nuget\\packages\\",
-        "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Application\\obj\\",
+        "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -147,8 +147,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj": {
-                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj"
+              "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj": {
+                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj"
               }
             }
           }
@@ -224,14 +224,14 @@
         }
       }
     },
-    "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj": {
+    "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj",
+        "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj",
         "projectName": "Medimind.Domain",
-        "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj",
+        "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj",
         "packagesPath": "C:\\Users\\Ahmed Mubarak\\.nuget\\packages\\",
-        "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\obj\\",
+        "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -325,14 +325,14 @@
         }
       }
     },
-    "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj": {
+    "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj",
+        "projectUniqueName": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj",
         "projectName": "Medimind.Infrastructure",
-        "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj",
+        "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\Medimind.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\Ahmed Mubarak\\.nuget\\packages\\",
-        "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Infrastructure\\obj\\",
+        "outputPath": "E:\\Graduation Project\\Medimind\\Medimind.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -353,11 +353,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Application\\Medimind.Application.csproj": {
-                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Application\\Medimind.Application.csproj"
+              "E:\\Graduation Project\\Medimind\\Medimind.Application\\Medimind.Application.csproj": {
+                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Application\\Medimind.Application.csproj"
               },
-              "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj": {
-                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj"
+              "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj": {
+                "projectPath": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj"
               }
             }
           }

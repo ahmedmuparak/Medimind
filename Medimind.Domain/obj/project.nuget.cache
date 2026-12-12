@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nSIQ70yC73k=",
+  "dgSpecHash": "vHTAECRcOnc=",
   "success": true,
-  "projectFilePath": "E:\\Graduation Project\\Medimind\\Medimind.API\\Medimind.Domain\\Medimind.Domain.csproj",
+  "projectFilePath": "E:\\Graduation Project\\Medimind\\Medimind.Domain\\Medimind.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Ahmed Mubarak\\.nuget\\packages\\azure.core\\1.41.0\\azure.core.1.41.0.nupkg.sha512",
     "C:\\Users\\Ahmed Mubarak\\.nuget\\packages\\azure.identity\\1.12.1\\azure.identity.1.12.1.nupkg.sha512",
